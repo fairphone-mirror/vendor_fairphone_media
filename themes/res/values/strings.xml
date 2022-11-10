@@ -16,5 +16,11 @@
 <resources>
 
     <string name="app_name">Fairphone Themes</string>
+
+    <string name="bundle_name_color1">Blue</string>
+    <string name="bundle_name_color2">Red</string>
+    <string name="bundle_name_color3">Yellow</string>
+    <string name="bundle_name_color4">Green</string>
+    <string name="bundle_name_default">Default</string>
 </resources>
 

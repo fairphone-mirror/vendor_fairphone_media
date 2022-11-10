@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary_color1">#ff0000ff</color>
+    <color name="color_primary_color2">#ffff0000</color>
+    <color name="color_primary_color3">#ffffff00</color>
+    <color name="color_primary_color4">#ff00ff00</color>
+    <color name="color_primary_default">#ffffffff</color>
+    <color name="color_secondary_color1">#ff0000ff</color>
+    <color name="color_secondary_color2">#ffff0000</color>
+    <color name="color_secondary_color3">#ffffff00</color>
+    <color name="color_secondary_color4">#ff00ff00</color>
+    <color name="color_secondary_default">#ffffffff</color>
+</resources>
