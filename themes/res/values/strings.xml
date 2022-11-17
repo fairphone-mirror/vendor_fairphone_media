@@ -22,5 +22,7 @@
     <string name="bundle_name_color3">Yellow</string>
     <string name="bundle_name_color4">Green</string>
     <string name="bundle_name_default">Default</string>
+
+    <string name="google_folder_title">Google</string>
 </resources>
 
