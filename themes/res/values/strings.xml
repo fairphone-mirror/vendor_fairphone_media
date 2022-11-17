@@ -16,6 +16,7 @@
   -->
 <resources>
     <string name="app_name" translatable="false">Fairphone Themes</string>
+    <string name="google_folder_title">Google</string>
     <string name="rainbow_color_name_red">Red</string>
     <string name="rainbow_color_name_orange">Orange</string>
     <string name="rainbow_color_name_yellow">Yellow</string>

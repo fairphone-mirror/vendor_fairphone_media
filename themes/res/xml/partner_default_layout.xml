@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2017 Google Inc. All Rights Reserved. -->
+<favorites xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">
+  <!-- In Launcher3, workspaces extend infinitely to the right, incrementing from zero -->
+
+  <!-- Hotseat (We use the screen as the position of the item in the hotseat) -->
+  <!-- Dialer Messaging Calendar Contacts Camera -->
+  <resolve container="-101" screen="0" x="0" y="0">
+    <favorite uri="\#Intent;action=android.intent.action.DIAL;end" />
+    <favorite uri="tel:123" />
+    <favorite uri="\#Intent;action=android.intent.action.CALL_BUTTON;end" />
+  </resolve>
+
+  <resolve container="-101" screen="1" x="1" y="0">
+    <favorite uri="\#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MESSAGING;end" />
+    <favorite uri="sms:" />
+    <favorite uri="smsto:" />
+    <favorite uri="mms:" />
+    <favorite uri="mmsto:" />
+  </resolve>
+
+  <resolve container="-101" screen="2" x="2" y="0">
+    <favorite packageName="com.android.chrome" className="com.google.android.apps.chrome.Main"/>
+  </resolve>
+
+  <resolve container="-101" screen="3" x="3" y="0">
+    <favorite uri="\#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_CALENDAR;end" />
+  </resolve>
+
+  <resolve container="-101" screen="4" x="4" y="0">
+    <favorite packageName="com.android.fpcamera3" className="com.android.camera.CameraActivity" />
+  </resolve>
+
+  <!-- Google folder -->
+  <folder title="@string/google_folder_title" screen="0" x="0" y="4">
+    <!-- Google Search -->
+    <favorite packageName="com.google.android.googlequicksearchbox" className="com.google.android.googlequicksearchbox.SearchActivity"/>
+    <!-- Gmail -->
+    <favorite packageName="com.google.android.gm" className="com.google.android.gm.ConversationListActivityGmail"/>
+    <!-- Maps -->
+    <favorite packageName="com.google.android.apps.maps" className="com.google.android.maps.MapsActivity"/>
+    <!-- YouTube -->
+    <favorite packageName="com.google.android.youtube" className="com.google.android.youtube.app.honeycomb.Shell$HomeActivity"/>
+    <!-- Drive -->
+    <favorite packageName="com.google.android.apps.docs" className="com.google.android.apps.docs.app.NewMainProxyActivity"/>
+    <!-- YouTube Music -->
+    <favorite packageName="com.google.android.apps.youtube.music" className="com.google.android.apps.youtube.music.activities.MusicActivity"/>
+    <!-- Google TV -->
+    <favorite packageName="com.google.android.videos" className="com.google.android.youtube.videos.EntryPoint"/>
+    <!-- Duo -->
+    <favorite packageName="com.google.android.apps.tachyon" className="com.google.android.apps.tachyon.MainActivity"/>
+    <!-- Photos -->
+    <favorite packageName="com.google.android.apps.photos" className="com.google.android.apps.photos.home.HomeActivity"/>
+  </folder>
+
+  <!-- Play Store -->
+  <resolve screen="0" x="4" y="4">
+    <favorite packageName="com.android.vending" className="com.android.vending.AssetBrowserActivity" />
+  </resolve>
+
+  <!--At a glance widget -->
+  <appwidget
+        packageName="com.google.android.googlequicksearchbox"
+        className="com.google.android.apps.gsa.staticplugins.smartspace.widget.SmartspaceWidgetProvider"
+        screen="0"
+        x="0"
+        y="0"
+        spanX="5"
+        spanY="1" />
+
+  <favorite screen="0" x="1" y="4" packageName="com.orange.update" className="com.orange.update.DashboardActivity"/>
+
+  <!--1x1 Orange widget -->
+  <appwidget
+        packageName="com.orange.update"
+        className="com.orange.update.widget.FolderWidgetProvider"
+        screen="0"
+        x="2"
+        y="4"
+        spanX="1"
+        spanY="1" />
+</favorites>
