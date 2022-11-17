@@ -20,7 +20,8 @@
   </resolve>
 
   <resolve container="-101" screen="2" x="2" y="0">
-    <favorite packageName="com.android.chrome" className="com.google.android.apps.chrome.Main"/>
+    <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_BROWSER;end" />
+    <favorite launcher:uri="http://www.example.com/" />
   </resolve>
 
   <resolve container="-101" screen="3" x="3" y="0">
@@ -28,7 +29,8 @@
   </resolve>
 
   <resolve container="-101" screen="4" x="4" y="0">
-    <favorite packageName="com.android.fpcamera3" className="com.android.camera.CameraActivity" />
+    <favorite launcher:uri="#Intent;action=android.media.action.STILL_IMAGE_CAMERA;end" />
+    <favorite launcher:uri="#Intent;action=android.intent.action.CAMERA_BUTTON;end" />
   </resolve>
 
   <!-- Google folder -->
@@ -55,7 +57,8 @@
 
   <!-- Play Store -->
   <resolve screen="0" x="4" y="4">
-    <favorite packageName="com.android.vending" className="com.android.vending.AssetBrowserActivity" />
+    <favorite launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MARKET;end" />
+    <favorite launcher:uri="market://details?id=com.android.launcher" />
   </resolve>
 
   <!--At a glance widget -->
