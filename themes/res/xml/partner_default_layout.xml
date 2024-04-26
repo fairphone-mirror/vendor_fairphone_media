@@ -70,15 +70,13 @@
         spanX="5"
         spanY="1" />
 
-  <favorite screen="0" x="1" y="4" packageName="com.orange.update" className="com.orange.update.DashboardActivity"/>
-
-  <!--1x1 Orange widget -->
+  <!--2x1 Orange widget -->
   <appwidget
         packageName="com.orange.update"
-        className="com.orange.update.widget.FolderWidgetProvider"
+        className="com.orange.update.widget.ComboFolderWidgetProvider"
         screen="0"
-        x="2"
+        x="1"
         y="4"
-        spanX="1"
+        spanX="2"
         spanY="1" />
 </favorites>
