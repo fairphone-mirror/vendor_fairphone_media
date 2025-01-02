@@ -1,0 +1,31 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2023-2024 Fairphone B.V.
+
+prebuilt_etc {
+    name: "fairphone_charger_battery_scale",
+    src: "battery_scale.png",
+    relative_install_path: "res/images/charger",
+    filename_from_src: true,
+    product_specific: true,
+}
+
+prebuilt_etc {
+    name: "fairphone_charger_battery_fail",
+    src: "battery_fail.png",
+    relative_install_path: "res/images/charger",
+    filename_from_src: true,
+    product_specific: true,
+
+}
+
+prebuilt_etc {
+    name: "fairphone_charger_animation",
+    required: [
+        "fairphone_charger_battery_scale",
+        "fairphone_charger_battery_fail",
+    ],
+    src: "animation.txt",
+    relative_install_path: "res/values/charger",
+    filename_from_src: true,
+    product_specific: true,
+}
