@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2025 Fairphone B.V.
+
+prebuilt_media {
+    name: "Sunbeam",
+    src: "Sunbeam.mp3",
+    relative_install_path: "audio/ringtones",
+    product_specific: true,
+    filename_from_src: true,
+}
