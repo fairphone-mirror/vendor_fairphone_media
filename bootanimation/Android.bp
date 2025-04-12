@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2025 Fairphone B.V.
+
+prebuilt_media {
+    name: "fp4-bootanimation",
+    srcs: [
+        "fp4-bootanimation.zip",
+    ],
+    dsts: [
+        "bootanimation.zip",
+    ],
+    product_specific: true,
+}
